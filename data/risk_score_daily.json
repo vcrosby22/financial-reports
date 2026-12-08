@@ -2471,6 +2471,19 @@
       "source": "github_actions",
       "github_sha": "36ef7bb001c5a856b3c562b0d6ddf1e4d1b9ae60",
       "github_run_id": "47944100647"
+    },
+    "2026-12-08": {
+      "snapshot_date": "2026-12-08",
+      "ts_utc": "2026-12-08T07:14:29.160311+00:00",
+      "score": 100,
+      "score_uncapped": 783,
+      "overall_risk": "heavy_stress",
+      "critical_count": 13,
+      "warning_count": 33,
+      "leading_signal_count": 14,
+      "source": "github_actions",
+      "github_sha": "749acd9c32ec22859c65ba3de8ce5a98e65cda52",
+      "github_run_id": "48008611508"
     }
   }
 }
