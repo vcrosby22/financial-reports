@@ -2500,16 +2500,16 @@
     },
     "2026-12-10": {
       "snapshot_date": "2026-12-10",
-      "ts_utc": "2026-12-10T09:54:26.667986+00:00",
+      "ts_utc": "2026-12-10T14:42:23.404315+00:00",
       "score": 100,
-      "score_uncapped": 585,
+      "score_uncapped": 613,
       "overall_risk": "heavy_stress",
-      "critical_count": 8,
-      "warning_count": 27,
-      "leading_signal_count": 13,
+      "critical_count": 7,
+      "warning_count": 31,
+      "leading_signal_count": 15,
       "source": "github_actions",
-      "github_sha": "c433fd234a9dbc934a9a052faeac251455f86c2e",
-      "github_run_id": "48519153779"
+      "github_sha": "0ee8c6e91800a97fb953c7ebbfe9cd0767a8a2b4",
+      "github_run_id": "48570654812"
     }
   }
 }
