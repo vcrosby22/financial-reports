@@ -2552,14 +2552,16 @@
     },
     "2026-12-16": {
       "snapshot_date": "2026-12-16",
-      "ts_utc": "2026-12-16T04:36:03.962123+00:00",
+      "ts_utc": "2026-12-16T19:43:54.970407+00:00",
       "score": 100,
-      "score_uncapped": 463,
+      "score_uncapped": 836,
       "overall_risk": "heavy_stress",
-      "critical_count": 6,
-      "warning_count": 15,
-      "leading_signal_count": 17,
-      "source": "github_actions"
+      "critical_count": 10,
+      "warning_count": 42,
+      "leading_signal_count": 16,
+      "source": "github_actions",
+      "github_sha": "607d0dd0870a7ac012bbf08f8c5d9a06c3da05d4",
+      "github_run_id": "49887498632"
     }
   }
 }
