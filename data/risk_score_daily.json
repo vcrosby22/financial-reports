@@ -2654,7 +2654,7 @@
     },
     "2026-12-25": {
       "snapshot_date": "2026-12-25",
-      "ts_utc": "2026-12-25T16:55:53.811284+00:00",
+      "ts_utc": "2026-12-26T01:30:53.463118+00:00",
       "score": 100,
       "score_uncapped": 408,
       "overall_risk": "heavy_stress",
@@ -2662,8 +2662,19 @@
       "warning_count": 17,
       "leading_signal_count": 15,
       "source": "github_actions",
-      "github_sha": "d3178d1461558e494afeb3b6bed3f3c22464629d",
-      "github_run_id": "51817725065"
+      "github_sha": "2932d6b9d33b643231a6ca48b52342f45864fe83",
+      "github_run_id": "51877659635"
+    },
+    "2026-12-26": {
+      "snapshot_date": "2026-12-26",
+      "ts_utc": "2026-12-26T01:30:53.462713+00:00",
+      "score": 100,
+      "score_uncapped": 408,
+      "overall_risk": "heavy_stress",
+      "critical_count": 4,
+      "warning_count": 17,
+      "leading_signal_count": 15,
+      "source": "github_actions"
     }
   }
 }
