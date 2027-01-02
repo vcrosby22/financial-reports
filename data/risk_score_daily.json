@@ -2730,16 +2730,27 @@
     },
     "2027-01-01": {
       "snapshot_date": "2027-01-01",
-      "ts_utc": "2027-01-01T17:49:22.361811+00:00",
+      "ts_utc": "2027-01-02T02:09:12.625210+00:00",
       "score": 100,
-      "score_uncapped": 448,
+      "score_uncapped": 468,
       "overall_risk": "heavy_stress",
       "critical_count": 5,
-      "warning_count": 19,
+      "warning_count": 21,
       "leading_signal_count": 14,
       "source": "github_actions",
-      "github_sha": "84f464892404ad503715e9276953ec0d2becf153",
-      "github_run_id": "53175622779"
+      "github_sha": "97e776216e6d05d7e8a708204420e612ff08a3ee",
+      "github_run_id": "53233673685"
+    },
+    "2027-01-02": {
+      "snapshot_date": "2027-01-02",
+      "ts_utc": "2027-01-02T02:09:12.624864+00:00",
+      "score": 100,
+      "score_uncapped": 468,
+      "overall_risk": "heavy_stress",
+      "critical_count": 5,
+      "warning_count": 21,
+      "leading_signal_count": 14,
+      "source": "github_actions"
     }
   }
 }
